@@ -1,0 +1,5 @@
+name  post  salary
+ali   dir   3000
+khan  HR    2500
+wasi  princpal  3000
+hassan worker   400
